@@ -2,7 +2,7 @@
 
 ## Session Details
 - **Candidate:** Fredrick Oloo Otieno (Oloo Otieno)
-- **Interviewer (Peer / Mentor):** *[Enter Peer/Mentor Name — e.g., PLP Cohort Peer / Clinical M&E Mentor]*
+- **Interviewer (Peer / Mentor):** *David Bii*
 - **Date & Duration:** December 12, 2026 — 20 minutes (12 min technical & SQL/Python walkthrough + 8 min STAR behavioural Q&A)
 - **Focus Areas Covered:** `LEFT JOIN` vs. `INNER JOIN`, missing-data imputation trade-offs, explaining $p$-values and correlation ($r = -0.94$) to non-technical stakeholders, and walking through `src/cleaning.py` + `sql/queries.sql`.
 
